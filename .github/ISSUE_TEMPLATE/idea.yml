@@ -1,0 +1,30 @@
+name: Feature idea
+description: Something Plush could do, on any platform.
+labels: ["idea", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas for every platform live here, including ones Plush isn't on yet.
+        Search first: a thumbs-up on an existing idea counts as a vote.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you'd like, and what it would let you do.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Windows 11, Windows 10, macOS 26, macOS 15, macOS 14, Linux, Android TV]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plush version
+      placeholder: "0.21.1"
+    validations:
+      required: false

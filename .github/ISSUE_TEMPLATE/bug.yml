@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in Plush doesn't work as it should.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. You can also send this from [plush.watch/feedback](https://plush.watch/feedback/?type=bug).
+        Search the open issues first: a thumbs-up on an existing one counts as a vote.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. Steps to make it happen again help most.
+      placeholder: |
+        1. Open a long MKV from Jellyfin
+        2. Seek forward twice
+        3. Subtitles run about a second late
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where the film came from
+      options: [Jellyfin, Emby, Plex, Zurg, Folders, WebDAV, A link, Not sure]
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Windows 11, Windows 10, macOS 26, macOS 15, macOS 14, Linux, Android TV]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plush version
+      description: In Plush, Settings › About.
+      placeholder: "0.21.1"
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Optional. Leave out anything private, such as server addresses or passwords.
+    validations:
+      required: false

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Plush docs
+    url: https://plush.watch/docs/
+    about: Setup guides, troubleshooting and answers to common questions.
+  - name: Send from plush.watch
+    url: https://plush.watch/feedback/
+    about: The same reports and ideas, with voting and the roadmap.
